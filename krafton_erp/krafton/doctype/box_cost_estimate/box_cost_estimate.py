@@ -104,7 +104,6 @@ def make_quotation(source_name, target_doc=None):
     if est.docstatus != 1 or est.workflow_state != "Approved":
         frappe.throw("Approve the estimate first")
 
-    # Prevent duplicate Quotation
     existing = frappe.db.get_value(
         "Quotation Item",
         {
