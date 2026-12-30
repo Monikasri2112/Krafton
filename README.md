@@ -1,4 +1,4 @@
-# KRAFTON ERP – Round 1 Customizations
+# KRAFTON ERP
 
 ## Business Overview
 
@@ -90,8 +90,6 @@ The implementation validates order details against the approved requirement and 
 **Business Benefits:**
 - Accurate raw material planning.
 - Reduced manual BOM preparation.
-- Improved consistency between sales and manufacturing.
-- Better production readiness.
 
 ## Business Process Flow
 
