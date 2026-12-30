@@ -279,3 +279,14 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+doc_events = {
+    "Sales Order": {
+        "before_validate": "krafton_erp.events.fetch_estimate",
+        "validate": "krafton_erp.events.validate_sales_order",
+        "on_submit": "krafton_erp.events.generate_bom"
+    }
+}
+
+doctype_js = {
+    "Sales Order": "public/js/sales_order.js"
+}
